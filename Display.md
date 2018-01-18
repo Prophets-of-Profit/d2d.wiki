@@ -6,6 +6,10 @@ Display is the main part of the d2d application. It handles events and runs a ma
 
 ### Constructor
 
+|Constructor Arguments|Description|
+|-|-|
+|`this(int w, int h, SDL_WindowFlags flags = SDL_WINDOW_SHOWN, uint rendererFlags = 0, string title = "", string iconPath = null)`|Constructs a Display with the given width and height, SDL flags [[see here]](https://wiki.libsdl.org/SDL_WindowFlags), title, and the directory of the application icon's image.| 
+
 ### Data
 
 |Variable|Description|
@@ -23,6 +27,7 @@ Display is the main part of the d2d application. It handles events and runs a ma
 
 |Method|Description|
 |-|-|
-|`@property ulong frames()
+|`@property ulong frames()`|Gets the private `_frames` variable.|
+|`@property Keyboard keyboard()`[[docs]](../blob/master/source/d2d/sdl2/Keyboard.d)|Gets the Keyboard object contained in Display|
 
 
