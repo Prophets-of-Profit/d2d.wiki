@@ -23,7 +23,7 @@ Display is the main part of the d2d application. It handles events and runs a ma
 |`Screen screen`[[docs]](../blob/master/source/d2d/Screen.d)|The Screen object contained by the application. Will run the Screen's onFrame() and draw() methods.|
 |`private Window window`[[docs]](../blob/master/source/d2d/sdl2/Window.d)|The window of the application. See Window for more details.|
 
-#Methods
+# Methods
 
 |Method|Description|
 |-|-|
