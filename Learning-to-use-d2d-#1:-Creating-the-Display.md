@@ -1,5 +1,8 @@
 # Welcome!
 
+### Note
+This tutorial is unfinished. Use it at your own risk.
+
 This is the first part of a step-by-step tutorial that goes through all of the functionality in d2d, how it is used, and the various ways it can be useful. To start, we will be creating the HelloWorld-mk1 project. 
 
 All of the example programs can be found here (TODO)
@@ -12,7 +15,9 @@ To initialize a Dub package, open a command prompt and go to an empty folder whe
 
 TODO: add image
 
-Your Dub project is then complete! It will already have started making some code for you in source. If you want to run the project, simply type dub run when in the base directory. If you want to make changes to any of the fields entered while initializing the project, they are saved in `dub.json`.
+Your Dub project is then complete! It will already have started making some code for you in source. If you want to run the project, simply type dub run when in the base directory. If you want to make changes to any of the fields entered while initializing the project, they are saved in `dub.json`. 
+
+To update to the latest d2d version, use the command `dub upgrade` and it will automatically update all dependencies to the latest version.
 
 ## SDL2 Libraries
 
@@ -29,4 +34,72 @@ To create a Display, we can use the following code:
 import d2d;
 
 void main() {
-    Display myDisplay = new Display(640, 480, SDL_Window_Flags, 0, "This is a test");
+    Display myDisplay = new Display(640, 480, SDL_WINDOW_SHOWN, 0, "Hello World!", null);
+}
+```
+
+This code will initialize a window of width 640 and height 480 with the title "Hello World!". There are several parameters left unexplained, so let's remedy that. First, SDL_WINDOW_SHOWN. This is an SDL Window Flag, which have various functions on the window. Below is a list of all of the SDL Window Flags:
+|Flag|Description|
+|-|-|
+|SDL_WINDOW_FULLSCREEN|Creates a fullscreen window.|
+|SDL_WINDOW_FULLSCREEN_DESKTOP|Creates a fullscreen window with the desktop's current resolution.|
+|SDL_WINDOW_OPENGL|Makes the window usable with OpenGL, another graphics library.|
+|SDL_WINDOW_SHOWN|Makes the window visible. This is the only flag which exists by default in d2d.|
+|SDL_WINDOW_HIDDEN|The opposite of SDL_WINDOW_SHOWN.|
+|SDL_WINDOW_BORDERLESS|Removes all of the borders of the window
+
+SDL_WINDOW_RESIZABLE
+
+window can be resized
+
+SDL_WINDOW_MINIMIZED
+
+window is minimized
+
+SDL_WINDOW_MAXIMIZED
+
+window is maximized
+
+SDL_WINDOW_INPUT_GRABBED
+
+window has grabbed input focus
+
+SDL_WINDOW_INPUT_FOCUS
+
+window has input focus
+
+SDL_WINDOW_MOUSE_FOCUS
+
+window has mouse focus
+
+SDL_WINDOW_FOREIGN
+
+window not created by SDL
+
+SDL_WINDOW_ALLOW_HIGHDPI
+
+window should be created in high-DPI mode if supported (>= SDL 2.0.1)
+
+SDL_WINDOW_MOUSE_CAPTURE
+
+window has mouse captured (unrelated to INPUT_GRABBED, >= SDL 2.0.4)
+
+SDL_WINDOW_ALWAYS_ON_TOP
+
+window should always be above others (X11 only, >= SDL 2.0.5)
+
+SDL_WINDOW_SKIP_TASKBAR
+
+window should not be added to the taskbar (X11 only, >= SDL 2.0.5)
+
+SDL_WINDOW_UTILITY
+
+window should be treated as a utility window (X11 only, >= SDL 2.0.5)
+
+SDL_WINDOW_TOOLTIP
+
+window should be treated as a tooltip (X11 only, >= SDL 2.0.5)
+
+SDL_WINDOW_POPUP_MENU
+
+window should be treated as a popup menu (X11 only, >= SDL 2.0.5)
