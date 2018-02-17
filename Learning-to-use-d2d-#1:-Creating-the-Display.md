@@ -39,6 +39,7 @@ void main() {
 ```
 
 This code will initialize a window of width 640 and height 480 with the title "Hello World!". There are several parameters left unexplained, so let's remedy that. First, SDL_WINDOW_SHOWN. This is an SDL Window Flag, which have various functions on the window. Below is a list of all of the SDL Window Flags:
+
 |Flag|Description|
 |-|-|
 |SDL_WINDOW_FULLSCREEN|Creates a fullscreen window.|
@@ -46,60 +47,24 @@ This code will initialize a window of width 640 and height 480 with the title "H
 |SDL_WINDOW_OPENGL|Makes the window usable with OpenGL, another graphics library.|
 |SDL_WINDOW_SHOWN|Makes the window visible. This is the only flag which exists by default in d2d.|
 |SDL_WINDOW_HIDDEN|The opposite of SDL_WINDOW_SHOWN.|
-|SDL_WINDOW_BORDERLESS|Removes all of the borders of the window
+|SDL_WINDOW_BORDERLESS|Removes all of the borders and taskbar icon of the window.|
+|SDL_WINDOW_RESIZABLE|Allows the window to be resized.|
+|SDL_WINDOW_MINIMIZED|The window initializes minimized.|
+|SDL_WINDOW_MAXIMIZED|The window initializes with the monitor's dimensions.|
+|SDL_WINDOW_INPUT_GRABBED|Locks inputs (including the mouse) to the window.|
+|SDL_WINDOW_INPUT_FOCUS|Checks for keyboard inputs even when the window is not active.|
+|SDL_WINDOW_MOUSE_FOCUS|Checks for mouse inputs even when the window is not active.|
+|SDL_WINDOW_FOREIGN|SDL is not used to create the window.|
+|SDL_WINDOW_ALLOW_HIGHDPI|Enables high DPI (dots per inch) if supported by the monitor.|
+|SDL_WINDOW_MOUSE_CAPTURE|Allows for mouse events to be captured when the window is not active.|
+|SDL_WINDOW_ALWAYS_ON_TOP|The window will always be on top of other windows.|
+|SDL_WINDOW_SKIP_TASKBAR|The window will not be added to the taskbar.|
+|SDL_WINDOW_UTILITY|Treats the window as a utility window.|
+|SDL_WINDOW_TOOLTIP|Treats the window as a tooltip.|
+|SDL_WINDOW_POPUP_MENU|Treats the window as a popup.|
 
-SDL_WINDOW_RESIZABLE
+After the window flags come the renderer flags. The renderer flags will be discussed later in further detail. To have no flags, use 0 as the parameter. To use multiple flags, use the unary or operator ( | ). For example, `SDL_WINDOW_SHOWN|SDL_WINDOW_RESIZABLE`.
 
-window can be resized
+The next parameter is the window's title. In this example, the title is set to "Hello World!". The final parameter is an icon for the window on the taskbar, passed in as a directory for the image used for the icon. Once you have constructed your window, enter the line of code `display.run()`. Then, your program should run! 
 
-SDL_WINDOW_MINIMIZED
-
-window is minimized
-
-SDL_WINDOW_MAXIMIZED
-
-window is maximized
-
-SDL_WINDOW_INPUT_GRABBED
-
-window has grabbed input focus
-
-SDL_WINDOW_INPUT_FOCUS
-
-window has input focus
-
-SDL_WINDOW_MOUSE_FOCUS
-
-window has mouse focus
-
-SDL_WINDOW_FOREIGN
-
-window not created by SDL
-
-SDL_WINDOW_ALLOW_HIGHDPI
-
-window should be created in high-DPI mode if supported (>= SDL 2.0.1)
-
-SDL_WINDOW_MOUSE_CAPTURE
-
-window has mouse captured (unrelated to INPUT_GRABBED, >= SDL 2.0.4)
-
-SDL_WINDOW_ALWAYS_ON_TOP
-
-window should always be above others (X11 only, >= SDL 2.0.5)
-
-SDL_WINDOW_SKIP_TASKBAR
-
-window should not be added to the taskbar (X11 only, >= SDL 2.0.5)
-
-SDL_WINDOW_UTILITY
-
-window should be treated as a utility window (X11 only, >= SDL 2.0.5)
-
-SDL_WINDOW_TOOLTIP
-
-window should be treated as a tooltip (X11 only, >= SDL 2.0.5)
-
-SDL_WINDOW_POPUP_MENU
-
-window should be treated as a popup menu (X11 only, >= SDL 2.0.5)
+This concludes the first d2d tutorial. The next tutorial will teach the Screen class.
