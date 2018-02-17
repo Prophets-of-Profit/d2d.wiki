@@ -2,7 +2,7 @@
 
 This is the first part of a step-by-step tutorial that goes through all of the functionality in d2d, how it is used, and the various ways it can be useful. To start, we will be creating the HelloWorld-mk1 project.
 
-[HelloWorld-mk1](https://github.com/SaurabhTotey/d2d/tree/master/tutorials/HelloWorld-mk1)
+[HelloWorld-mk1](https://github.com/KadinTucker/d2d-tutorials/tree/master/1-HelloWorld-mk1)
 
 ## Using Dub
 
