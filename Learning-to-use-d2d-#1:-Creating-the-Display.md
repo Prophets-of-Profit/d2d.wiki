@@ -64,4 +64,6 @@ After the window flags come the renderer flags. The renderer flags will be discu
 
 The next parameter is the window's title. In this example, the title is set to "Hello World!". The final parameter is an icon for the window on the taskbar, passed in as a directory for the image used for the icon. Once you have constructed your window, enter the line of code `display.run()`. Then, your program should run! 
 
-This concludes the first d2d tutorial. The next tutorial will teach the Screen class.
+## Conclusion
+
+This concludes the first d2d tutorial, which taught how to create a display and run it. The next tutorial will teach the Screen class. That tutorial can be found here (TODO).
