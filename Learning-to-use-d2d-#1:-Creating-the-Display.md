@@ -1,11 +1,8 @@
 # Welcome!
 
-### Note
-This tutorial is unfinished. Use it at your own risk.
+This is the first part of a step-by-step tutorial that goes through all of the functionality in d2d, how it is used, and the various ways it can be useful. To start, we will be creating the HelloWorld-mk1 project.
 
-This is the first part of a step-by-step tutorial that goes through all of the functionality in d2d, how it is used, and the various ways it can be useful. To start, we will be creating the HelloWorld-mk1 project. 
-
-All of the example programs can be found here (TODO)
+[HelloWorld-mk1](https://github.com/SaurabhTotey/d2d/tree/master/tutorials/HelloWorld-mk1)
 
 ## Using Dub
 
